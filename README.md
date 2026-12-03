@@ -2,7 +2,7 @@
 
 I'm **Johnny Kao**.
 
-This GitHub is a second Johnny — a space for open-source contributions, experiments, and ideas worth exploring.
+GitHub is where I pursue my interests beyond finance — exploring science, engineering, and technology through independent research and open-source contributions.
 
 My background spans **finance, consulting, strategy, and cross-border systems**. My interests also include research and publishing. I've never liked staying in just one lane.
 
