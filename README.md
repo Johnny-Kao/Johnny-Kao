@@ -34,13 +34,25 @@ Selected upstream contributions and performance research.
 *Performance gains reflect workload-specific benchmarks, including execution time, CPU efficiency, and throughput.*
 ## 🛠️ Correctness, Reliability & Concurrency
 
-| Project | Improvement | Validation / outcome |
-|---|---|---|
-| **[NumPy #32802](https://github.com/numpy/numpy/pull/32802)** | Eliminated signed-shift undefined behavior | **UBSan verified · 48,592 tests passed** |
-| **[SciPy #26225](https://github.com/scipy/scipy/pull/26225)** | Fixed iteration accounting for four root-finding solvers | **178 tests passed** |
-| **[QuickFIX/J #1363](https://github.com/quickfix-j/quickfixj/pull/1363)** | Prevented failed synchronous FIX writes from reporting success | **Merged · 9/9 fork CI jobs passed** |
-| **[python-blosc2 #713](https://github.com/Blosc/python-blosc2/pull/713)** | Fixed two thread-safety bugs affecting free-threaded Python | **Merged · concurrent stress validated** |
+### Correctness, Reliability & Concurrency
 
+| Project | Domain | Contribution | Impact |
+|---|---|---|---|
+| [**NumPy**](https://github.com/numpy/numpy/pull/32787) | Scientific Computing | Preserved valid random generator state after failed reinitialization | Prevented interpreter crashes |
+| [**SciPy**](https://github.com/scipy/scipy/pull/26225) | Numerical Computing | Fixed uninitialized iteration statistics across four C-based root-finding solvers | Restored accurate solver statistics |
+| [**PostGIS**](https://github.com/postgis/postgis/pull/1201) | Geospatial Infrastructure | Prevented NaN elevation values from propagating to independent horizontal coordinates during affine transformations | Preserved spatial data integrity |
+| [**MPICH**](https://github.com/pmodels/mpich/pull/8233) | Parallel Computing | Corrected byte-count reporting for noncontiguous parallel file reads beyond EOF | Eliminated incorrect MPI I/O counts |
+| [**Kokkos**](https://github.com/kokkos/kokkos/pull/9725) | High-Performance Computing | Corrected arithmetic boundary checks in multidimensional parallel execution tile-size calculations | Eliminated signed integer overflow |
+| [**PX4**](https://github.com/PX4/PX4-Autopilot/pull/29537) | Autonomous Flight Systems | Corrected protocol state handling during mission transfer timeouts | Restored reliable timeout recovery |
+| [**ArduPilot / pymavlink**](https://github.com/ArduPilot/pymavlink/pull/1329) | Aerospace Communication | Corrected signature validation and timestamp update sequencing in the JavaScript MAVLink implementation | Preserved replay protection integrity |
+| [**QuickFIX/J**](https://github.com/quickfix-j/quickfixj/pull/1363) | Financial Infrastructure | Corrected synchronous message write failure handling in the FIX protocol engine | Prevented false-positive write success |
+| [**Python-Blosc2**](https://github.com/Blosc/python-blosc2/pull/713) | Scientific Data Compression | Resolved shared decompression context and concurrent NDArray read defects under free-threaded Python | Prevented data corruption and segmentation faults |
+| [**Ames Stereo Pipeline**](https://github.com/NeoGeographyToolkit/StereoPipeline/pull/523) | Geospatial Computing | Corrected elevation inconsistencies caused by shifting raster processing windows | **7.77 m discrepancy → 0** |
+| [**OpenQuake**](https://github.com/gem/oq-engine/pull/12195) | Seismic Risk Modelling | Restored omitted zero-loss scenarios in seismic loss curve statistics | **50% reduction in overstated loss estimates** |
+| [**LISFLOOD**](https://github.com/ec-jrc/lisflood-code/pull/240) | Hydrological Modelling | Corrected excessive irrigation water allocation in hydrological simulations | **38,927 excess allocations → 0** |
+| [**SBB**](https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/pull/242) | Railway Infrastructure | Corrected silent omission of transit services during railway network conversion | Restored transport network connectivity |
+
+*Quantified impacts reflect specific reproduced scenarios and regression tests.*
 ## 🔐 Security Research
 
 - **[CVE-2026-115529](https://github.com/Johnny-Kao/CoreFoundry-Project/blob/main/SECURITY_RESEARCH.md)** — Discovered and reported a curl Schannel TLS session-resumption vulnerability. **CVE assigned, upstream fix committed, and officially credited.**
