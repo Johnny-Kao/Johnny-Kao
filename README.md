@@ -8,9 +8,13 @@ My background spans **finance, consulting, strategy, and cross-border systems**.
 
 ## ⚡ Current Focus
 
-I focus on **performance, correctness, and concurrency** in open-source infrastructure — finding unnecessary work, fixing subtle issues, and making small, maintainable improvements backed by evidence.
+## Current Focus
 
-For detailed research, benchmarks, and contributions, see **[CoreFoundry Project](https://github.com/Johnny-Kao/CoreFoundry-Project)**.
+I conduct independent research and contribute upstream to open-source infrastructure across scientific computing, financial systems, cybersecurity, transportation, energy, and distributed systems.
+
+My work focuses on performance, correctness, reliability, security, and governance — turning reproducible findings into validated engineering improvements and upstream contributions.
+
+For the complete research portfolio, benchmarks, security disclosures, and contribution history, see [CoreFoundry](https://github.com/Johnny-Kao/CoreFoundry-Project).
 
 ## 🚀 Performance Highlights
 
