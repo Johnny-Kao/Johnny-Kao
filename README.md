@@ -20,20 +20,18 @@ For the complete research portfolio, benchmarks, security disclosures, and contr
 
 Selected upstream contributions and performance research.
 
-| Project | Optimization | Measured result |
-|---|---|---|
-| **[pandas #69916](https://github.com/pandas-dev/pandas/pull/69916)** | Removed redundant NA checks in numeric conversion | **16.5–24.7% less time** |
-| **[urllib3 #5304](https://github.com/urllib3/urllib3/pull/5304)** | Avoided redundant gzip decompression copies | **14.7–39.2% faster** |
-| **[urllib3 #5287](https://github.com/urllib3/urllib3/pull/5287)** | Optimized HTTP header processing | **9–13% faster** |
-| **[LZ4 #1858](https://github.com/lz4/lz4/issues/1858)** | Skipped unnecessary zero-length writes; later integrated upstream | **~10–25% faster** |
-| **[idna #279](https://github.com/kjd/idna/pull/279)** | Proposed an ASCII domain-label fast path; approach later adopted upstream | **79.5–85.1% less time** (original candidate) |
-| **[attrs #1636](https://github.com/python-attrs/attrs/pull/1636)** | Optimized `astuple()` for nested atomic sequences | **Up to 3.33× faster** |
-| **[Memray #1035](https://github.com/bloomberg/memray/pull/1035)** | Reduced multithreaded allocation contention | **Up to 28% lower runtime** |
-| **[c-blosc2 #805](https://github.com/Blosc/c-blosc2/pull/805)** | Eliminated unnecessary parallel overhead | **Up to 17.8× faster** |
-| **[python-blosc2 #728](https://github.com/Blosc/python-blosc2/pull/728)** | Removed redundant memory zeroing | **2–15% faster** |
+| Project | Domain | Contribution | Performance Gain |
+|---|---|---|---:|
+| [**pandas**](https://github.com/pandas-dev/pandas/pull/69916) | Data Analytics | Eliminated redundant checks in numeric conversion paths | **17–25%** |
+| [**urllib3**](https://github.com/urllib3/urllib3/pull/5304) | HTTP Infrastructure | Reduced unnecessary memory copying during gzip decompression | **19–23%** |
+| [**LZ4**](https://github.com/lz4/lz4/pull/1927) | Data Compression | Optimized execution overhead in compression paths | **10–25%** |
+| [**packaging**](https://github.com/pypa/packaging/pull/1429) | Python Infrastructure | Reduced redundant processing in package metadata evaluation | **~13%** |
+| [**reqwest**](https://github.com/seanmonstar/reqwest/pull/3116) | Rust Networking | Eliminated unnecessary HTTP header cloning | **8.5%** |
+| [**Memray**](https://github.com/bloomberg/memray/pull/1035) | Memory Profiling | Reduced synchronization overhead in memory allocation tracking | **Up to 28%** |
+| [**QuantLib**](https://github.com/lballabio/QuantLib/pull/2980) | Quantitative Finance | Eliminated redundant kernel evaluations in numerical computations | **1.70–1.94×** |
+| [**attrs**](https://github.com/python-attrs/attrs/pull/1636) | Python Infrastructure | Reduced redundant type detection during nested sequence conversion | **Up to 3.33×** |
 
-*Performance figures reflect specific benchmark workloads, not general production-wide speedups.*
-
+*Performance gains reflect workload-specific benchmarks, including execution time, CPU efficiency, and throughput.*
 ## 🛠️ Correctness, Reliability & Concurrency
 
 | Project | Improvement | Validation / outcome |
