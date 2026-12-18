@@ -8,8 +8,6 @@ My background spans **finance, consulting, strategy, and cross-border systems**.
 
 ## ⚡ Current Focus
 
-## Current Focus
-
 I conduct independent research and contribute upstream to open-source infrastructure across scientific computing, financial systems, cybersecurity, transportation, energy, and distributed systems.
 
 My work focuses on performance, correctness, reliability, security, and governance — turning reproducible findings into validated engineering improvements and upstream contributions.
@@ -55,7 +53,12 @@ Selected upstream contributions and performance research.
 *Quantified impacts reflect specific reproduced scenarios and regression tests.*
 ## 🔐 Security Research
 
-- **[CVE-2026-115529](https://github.com/Johnny-Kao/CoreFoundry-Project/blob/main/SECURITY_RESEARCH.md)** — Discovered and reported a curl Schannel TLS session-resumption vulnerability. **CVE assigned, upstream fix committed, and officially credited.**
+| Project | Domain | Research Contribution | Vulnerability ID | Severity |
+|---|---|---|---|---|
+| **curl** | Network Infrastructure | Identified a TLS session resumption flaw in the Schannel backend | [CVE-2026-115529](https://curl.se/docs/CVE-2026-115529.html) | Low |
+| **CERN ROOT** | Scientific Computing | Discovered a heap-buffer-overflow in RNTuple anchor decompression | [Upstream Fix](https://github.com/root-project/root/pull/23940) | Unrated |
+| **OpenEMS** | Energy Infrastructure | Independently discovered and validated an authorization flaw across six releases | [GHSA-6hgq-w42w-26pg](https://github.com/advisories/GHSA-6hgq-w42w-26pg) | **Critical · 9.8** |
+| **Vulnerability-Lookup** | Cybersecurity Infrastructure | Co-discovered an authentication bypass enabling account takeover | [CVE-2026-145249](https://www.cve.org/CVERecord?id=CVE-2026-145249) / [GCVE-1-2026-20017](https://vulnerability.circl.lu/vuln/GCVE-1-2026-20017) | Medium · 5.1 |
 
 <details>
 <summary><strong>🧭 Timeline Highlights</strong></summary>
